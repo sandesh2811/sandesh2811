@@ -16,6 +16,7 @@ I primarily work with TypeScript, Node.js, React and PostgreSQL, with an interes
 - **[Orchestrator Service](https://github.com/sandesh-engineering/orchestrator-service)**: Coordinates workflows between services in a distributed food delivery platform.
 - **[Dispatch Engine](https://github.com/sandesh-engineering/dispatch-engine)**: Finds and assigns nearby delivery agents to incoming orders.
 - **[Realtime Gateway](https://github.com/sandesh-engineering/realtime-gateway)**: Handles real-time communication and live order tracking between customers and delivery agents.
+- **[Gatekeeper](https://github.com/sandesh-engineering/gatekeeper)**: A distributed concurrency control service that manages global, product and tenant-level limits on expensive backend operations across multiple instances.
 
 ### Languages & Technologies
 
