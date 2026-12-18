@@ -17,7 +17,7 @@ I primarily work with TypeScript, Node.js, React and PostgreSQL, with an interes
 - **[Dispatch Engine](https://github.com/sandesh-engineering/dispatch-engine)**: Finds and assigns nearby delivery agents to incoming orders.
 - **[Realtime Gateway](https://github.com/sandesh-engineering/realtime-gateway)**: Handles real-time communication and live order tracking between customers and delivery agents.
 - **[Gatekeeper](https://github.com/sandesh-engineering/gatekeeper)**: A distributed concurrency control service that manages global, product and tenant-level limits on expensive backend operations across multiple instances.
-- **[Reverse Proxy](https://github.com/sandesh-engineering/realtime-gateway](https://github.com/sandesh-engineering/reverse-proxy))**: An HTTP reverse proxy built from scratch on raw TCP, with connection pooling, round-robin load balancing and health checks.
+- **[Reverse Proxy](https://github.com/sandesh-engineering/reverse-proxy)**: An HTTP reverse proxy built from scratch on raw TCP, with connection pooling, round-robin load balancing and health checks.
 
 ### Languages & Technologies
 
