@@ -27,7 +27,7 @@ I primarily work with TypeScript, Node.js, React and PostgreSQL, with an interes
 - **Databases & Messaging:** PostgreSQL, Redis, RabbitMQ, BullMQ
 - **Real-time:** WebSockets, Socket.IO
 - **Cloud & Infrastructure:** AWS (EC2, S3, SQS, IAM), Docker, GitHub Actions
-- **Observability & Monitoring:** OpenTelemetry, Prometheus, Grafana, Loki
+- **Observability & Monitoring:** OpenTelemetry, Jaeger, Prometheus, Grafana
 
 ### Connect
 
